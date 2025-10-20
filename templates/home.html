@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}Home - FastAPI Authentication{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+        <div class="card">
+            <div class="card-body text-center p-5">
+                <div class="mb-4">
+                    <i class="fas fa-shield-alt text-primary" style="font-size: 4rem;"></i>
+                </div>
+                <h1 class="card-title mb-4">Welcome to FastAPI Authentication</h1>
+                
+                <div class="d-grid gap-3">
+                    <a href="/login" class="btn btn-primary btn-lg">
+                        <i class="fas fa-sign-in-alt me-2"></i>
+                        Login
+                    </a>
+                    <a href="/register" class="btn btn-outline-primary btn-lg">
+                        <i class="fas fa-user-plus me-2"></i>
+                        Create Account
+                    </a>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
